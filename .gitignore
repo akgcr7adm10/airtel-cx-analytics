@@ -1,0 +1,10 @@
+.env
+data/care.db
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.sqlite
+*.sqlite3
